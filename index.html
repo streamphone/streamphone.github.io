@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="title">StreamPhone PC 프로그램 설치</title>
+<title data-i18n="title">StreamPhone PC 설치</title>
 <meta name="description" content="휴대폰을 PC 스트림덱으로 쓰는 StreamPhone의 PC 프로그램을 내려받습니다.">
 <style>
   @font-face { font-family:Pretendard; font-weight:400; font-display:swap; src:url(fonts/pretendard-regular.woff2) format("woff2"); }
@@ -20,6 +20,7 @@
   .lead { color:var(--muted); margin:0 0 24px; }
   .card { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; margin-bottom:14px; }
   .status { background:var(--wash); }
+  .again { margin-top:12px; }
   a.button { display:inline-block; background:var(--accent); color:var(--surface); text-decoration:none; font-weight:600;
     padding:12px 22px; border-radius:12px; margin-top:8px; }
   ol { list-style:none; counter-reset:step; padding:0; margin:0; }
@@ -40,16 +41,17 @@
 </head>
 <body>
 <main>
-  <h1 data-i18n="h1">StreamPhone PC 프로그램</h1>
-  <p class="lead" data-i18n="lead">휴대폰을 PC 스트림덱으로 씁니다. Windows 10·11용 무료 프로그램입니다.</p>
+  <h1 data-i18n="h1">StreamPhone PC</h1>
+  <p class="lead" data-i18n="lead">Windows 10·11용 프로그램입니다.</p>
 
   <section class="card status" id="pc">
     <strong data-i18n="downloading">설치 파일을 내려받는 중입니다.</strong>
-    <a class="button" id="download" href="https://github.com/streamphone/streamphone.github.io/releases/latest/download/StreamPhone_Setup_x64.exe" data-i18n="again">다시 내려받기</a>
+    <!-- 버튼은 안내 글 아래 줄에 둡니다(v0.9.19) -->
+    <div class="again"><a class="button" id="download" href="https://github.com/streamphone/streamphone.github.io/releases/latest/download/StreamPhone_Setup_x64.exe" data-i18n="again">다시 내려받기</a></div>
   </section>
   <section class="card status" id="phone" hidden>
-    <strong data-i18n="phone">이 페이지는 PC에서 여세요.</strong>
-    <div data-i18n="phone2">PC 브라우저 주소창에 <b>streamphone.github.io</b>를 입력하세요.</div>
+    <strong data-i18n="phone">이 페이지는 PC에서 열어야 합니다.</strong>
+    <div data-i18n="phone2">PC 브라우저 주소창에 <b>streamphone.github.io</b>를 입력합니다.</div>
   </section>
 
   <section class="card">
@@ -58,7 +60,7 @@
       <li><strong data-i18n="s2">StreamPhone에서 "연결 시작"을 누릅니다.</strong></li>
       <li><strong data-i18n="s3">휴대폰 앱에서 "QR 코드 스캔"을 누르고 PC 화면의 QR을 찍습니다.</strong></li>
     </ol>
-    <div class="note" data-i18n="note">PC와 휴대폰을 같은 공유기에 연결해 주세요.</div>
+    <div class="note" data-i18n="note">PC와 휴대폰을 같은 공유기에 연결합니다.</div>
   </section>
 
   <details class="card">
@@ -68,9 +70,9 @@
       <li data-i18n="h2x">"Windows의 PC 보호" 창이 뜨면 <b>추가 정보 → 실행</b>을 누릅니다.</li>
       <li data-i18n="h3x">휴대폰이 연결되지 않으면 Windows 설정 → 네트워크에서 집 네트워크(Wi-Fi 또는 유선)를 <b>개인 네트워크</b>로 바꿉니다.</li>
       <li data-i18n="h4x">공유기가 없거나 Wi-Fi로 연결되지 않으면 휴대폰을 USB 케이블로 PC에 꽂고 휴대폰 설정에서 <b>USB 테더링</b>을 켠 뒤 QR을 스캔합니다.</li>
-      <li data-i18n="h5x">설치 없이 쓰려면 <a href="https://github.com/streamphone/streamphone.github.io/releases/latest/download/StreamPhone_Windows_x64.zip">압축 파일</a>을 풀어 StreamPhone.exe를 실행합니다(자동 업데이트 안 됨).</li>
-      <li data-i18n="h6x">게스트 Wi-Fi나 회사·학교 Wi-Fi는 기기끼리 연결을 막는 경우가 많아요. 집 Wi-Fi를 쓰거나 USB로 연결해 보세요.</li>
-      <li data-i18n="h7x">QR은 정해진 시간 동안만 쓸 수 있어요. 시간이 지났으면 PC 프로그램에서 새 QR을 띄워 스캔하세요.</li>
+      <li data-i18n="h5x">설치 없이 쓰려면 <a href="https://github.com/streamphone/streamphone.github.io/releases/latest/download/StreamPhone_Windows_x64.zip">압축 파일</a>을 풀어 StreamPhone.exe를 실행합니다(자동 업데이트는 되지 않습니다).</li>
+      <li data-i18n="h6x">게스트 Wi-Fi나 회사·학교 Wi-Fi는 기기끼리 연결을 막는 경우가 많습니다. 집 Wi-Fi를 쓰거나 USB로 연결합니다.</li>
+      <li data-i18n="h7x">QR은 정해진 시간 동안만 쓸 수 있습니다. 시간이 지났으면 PC 프로그램에서 새 QR을 띄워 스캔합니다.</li>
     </ul>
   </details>
 
@@ -78,11 +80,11 @@
     <summary data-i18n="usb">USB로 연결하기</summary>
     <ol>
       <li data-i18n="u1">휴대폰을 USB 케이블로 PC에 꽂습니다.</li>
-      <li data-i18n="u2">휴대폰 설정 → 연결 → 모바일 핫스팟 및 테더링에서 <b>USB 테더링</b>을 켭니다. 메뉴 이름은 제조사마다 조금 달라요.</li>
+      <li data-i18n="u2">휴대폰 설정 → 연결 → 모바일 핫스팟 및 테더링에서 <b>USB 테더링</b>을 켭니다. 메뉴 이름은 제조사마다 조금 다릅니다.</li>
       <li data-i18n="u3">PC 프로그램의 주소 목록에서 <b>USB 연결</b>이 붙은 주소를 고르고 "연결 시작"을 누릅니다.</li>
       <li data-i18n="u4">휴대폰 앱에서 "QR 코드 스캔"을 누르고 PC 화면의 QR을 찍습니다.</li>
     </ol>
-    <div class="note" data-i18n="unote">테더링 중에는 PC 인터넷이 휴대폰 데이터를 쓸 수 있어요. PC의 Wi-Fi나 랜선 인터넷도 켜 두세요.</div>
+    <div class="note" data-i18n="unote">테더링 중에는 PC 인터넷이 휴대폰 데이터를 쓸 수 있습니다. PC의 Wi-Fi나 랜선 인터넷도 켜 둡니다.</div>
   </details>
 
   <footer>
@@ -95,8 +97,8 @@
   // 언어: ?lang=ko|en|ja, 없으면 브라우저 언어(한국어·일본어가 아니면 English).
   var T = {
     en: {
-      title: "Install the StreamPhone PC app", h1: "StreamPhone PC app",
-      lead: "Use your phone as a Stream Deck for your PC. A free app for Windows 10 and 11.",
+      title: "Install StreamPhone PC", h1: "StreamPhone PC",
+      lead: "For Windows 10 and 11.",
       downloading: "Downloading the installer.", again: "Download again",
       phone: "Open this page on your PC.", phone2: "Type <b>streamphone.github.io</b> in your PC browser's address bar.",
       s1: "Run the downloaded file to install.", s2: "Click \"Start connection\" in StreamPhone.",
@@ -118,8 +120,8 @@
       older: "Older versions", privacy: "Privacy policy"
     },
     ja: {
-      title: "StreamPhone PCアプリのインストール", h1: "StreamPhone PCアプリ",
-      lead: "スマホをPCのストリームデッキとして使えます。Windows 10・11用の無料アプリです。",
+      title: "StreamPhone PCのインストール", h1: "StreamPhone PC",
+      lead: "Windows 10・11用のプログラムです。",
       downloading: "インストーラーをダウンロードしています。", again: "もう一度ダウンロード",
       phone: "このページはPCで開いてください。", phone2: "PCのブラウザのアドレスバーに <b>streamphone.github.io</b> と入力してください。",
       s1: "ダウンロードしたファイルを実行してインストールします。", s2: "StreamPhoneで「接続を開始」を押します。",
