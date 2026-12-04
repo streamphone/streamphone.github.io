@@ -35,7 +35,7 @@ The phone communicates with the registered PC on the same local network using TL
 | Camera | Optional | Used solely to scan the connection QR code displayed on the PC screen. No photos or videos are stored or transmitted. |
 | Internet, network state, and wake lock | Required | Maintaining the connection with the PC on the same network. |
 
-1. The camera permission is requested after its purpose is explained, when the user first taps QR code scanning. If it is not granted, a new PC cannot be registered by QR code, but other functions, including connecting to an already registered PC and changing settings, remain available. The permission can be changed at any time in the phone's settings.
+1. The camera permission is requested after its purpose is explained, when the user taps QR code scanning. If it is not granted, a new PC cannot be registered by QR code, but other functions, including connecting to an already registered PC and changing settings, remain available. The permission can be changed at any time in the phone's settings.
 2. The Operator does not request location permission.
 
 ## 5. Advertising and Paid Purchases
@@ -44,7 +44,7 @@ The phone communicates with the registered PC on the same local network using TL
 
 | Collection tool | Collecting company | Items collected | Method | Purpose | Retention |
 | --- | --- | --- | --- | --- | --- |
-| Google Mobile Ads SDK (AdMob) | Google LLC | Advertising ID, device information (model, operating system version, and language), approximate location based on the IP address, advertisement view and click information, and ad SDK diagnostics | Sent automatically by the SDK when an advertisement is loaded on the control screen | Providing advertising, personalized advertising, measuring advertising performance, and preventing ad fraud | In accordance with [Google's data retention policy](https://policies.google.com/technologies/retention) |
+| Google Mobile Ads SDK (AdMob) | Google LLC | Advertising ID, device information (model, operating system version, and language), approximate location based on the IP address, advertisement view and click information, and ad SDK diagnostics | Sent automatically by the SDK when an advertisement is loaded or the ad consent status is checked (control screen, settings screen) | Providing advertising, personalized advertising, measuring advertising performance, and preventing ad fraud | In accordance with [Google's data retention policy](https://policies.google.com/technologies/retention) |
 
 2. In regions where consent to the processing of personal information is required, consent is requested before advertisements are displayed, and personalized advertising is limited in accordance with the consent given. Users in these regions may change their choices at any time under "Ad privacy settings" in the app's settings.
 3. Users may refuse or limit personalized advertising by resetting or deleting the advertising ID in Android settings. Purchasing Premium stops advertising-related collection.
@@ -77,11 +77,9 @@ The following information is processed outside the user's country in connection 
 
 | Recipient (contact) | Country | Items | Timing and method | Purpose | Retention | How to refuse |
 | --- | --- | --- | --- | --- | --- | --- |
-| Google LLC ([privacy inquiries](https://support.google.com/policies/contact/general_privacy_form)) | United States | Advertising-related information in Section 5 | Sent over the network when an advertisement is loaded on the control screen | Providing and measuring advertising | In accordance with Google's retention policy | Deleting the advertising ID, ad consent settings, purchasing Premium |
+| Google LLC ([privacy inquiries](https://support.google.com/policies/contact/general_privacy_form)) | United States | Advertising-related information in Section 5 | Sent over the network when an advertisement is loaded or the ad consent status is checked | Providing and measuring advertising | In accordance with Google's retention policy | Deleting the advertising ID, ad consent settings, purchasing Premium |
 | Google LLC (as above) | United States | Premium purchase and payment information | Sent through Google Play at the time of purchase | Processing payments and verifying purchases | In accordance with Google's retention policy | Not purchasing Premium |
 | GitHub, Inc. ([privacy inquiries](https://support.github.com/contact/privacy)) | United States | Program version and the PC's IP address | Sent over the network when the Windows program checks for a new version | Providing updates | In accordance with GitHub's retention policy | Turning off automatic update checks |
-
-Where required by law, such transfers rely on the safeguards provided by each recipient, such as standard contractual clauses.
 
 ## 11. Rights of Users
 
