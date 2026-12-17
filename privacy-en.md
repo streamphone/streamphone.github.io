@@ -33,10 +33,12 @@ The phone communicates with the registered PC on the same local network using TL
 | Permission | Type | Purpose |
 | --- | --- | --- |
 | Camera | Optional | Used solely to scan the connection QR code displayed on the PC screen. No photos or videos are stored or transmitted. |
+| Nearby devices (Bluetooth) | Optional | Used only to connect to a PC already paired with the phone when the user chooses a Bluetooth connection. It does not scan for nearby devices or determine location. |
 | Internet, network state, and wake lock | Required | Maintaining the connection with the PC on the same network. |
 
 1. The camera permission is requested after its purpose is explained when the app is first opened. If it was not granted then, it is requested again when the user taps QR code scanning. If it is not granted, a new PC cannot be registered by QR code, but other functions, including connecting to an already registered PC and changing settings, remain available. The permission can be changed at any time in the phone's settings.
-2. The Operator does not request location permission.
+2. On Android 12 and later, the Nearby devices (Bluetooth) permission is requested after its purpose is explained when the app is first opened. If it was not granted then, it is requested again when the user taps "Connect via Bluetooth". Wi-Fi and USB connections remain available without it.
+3. The Operator does not request location permission.
 
 ## 5. Advertising and Paid Purchases
 
