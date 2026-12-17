@@ -55,7 +55,7 @@ StreamPhone 운영자(이하 "운영자")는 StreamPhone Android 앱과 Windows 
 
 ## 6. Windows 프로그램
 
-Windows 프로그램은 조작 화면 배치, 휴대폰 등록 정보, OBS 및 Twitch 연동 정보를 해당 PC의 Windows 사용자 계정 폴더에 보관합니다. Twitch 연동 시 Windows 프로그램은 Twitch와 직접 통신하며, 해당 정보는 운영자에게 전송되지 않습니다.
+Windows 프로그램은 조작 화면 배치, 휴대폰 등록 정보, OBS 및 Twitch 연동 정보를 해당 PC의 Windows 사용자 계정 폴더에 보관합니다. Twitch 연동 시 Windows 프로그램은 Twitch와 직접 통신하며, 해당 정보는 운영자에게 전송되지 않습니다. 치지직 연동 시 방송 설정·채팅 요청은 Windows 프로그램이 치지직과 직접 통신합니다. 다만 로그인 코드를 토큰으로 바꾸거나 토큰을 새로 받거나 취소할 때, 그리고 카테고리를 찾을 때는 치지직이 요구하는 앱 비밀 키를 보호하기 위해 운영자의 중계 서버(Cloudflare Workers)를 거칩니다. 중계 서버는 요청을 치지직에 전달하기만 하며 토큰이나 요청 내용을 저장하거나 기록하지 않습니다.
 
 ## 7. 업데이트 확인
 

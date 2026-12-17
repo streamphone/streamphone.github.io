@@ -55,7 +55,7 @@ StreamPhone 的运营者（以下简称“运营者”）按照本隐私政策�
 
 ## 6. Windows 程序
 
-Windows 程序将操作界面布局、手机登记信息以及 OBS 和 Twitch 联动信息保存在相应电脑的 Windows 用户账户文件夹中。连接 Twitch 时，Windows 程序直接与 Twitch 通信，相关信息不会发送给运营者。
+Windows 程序将操作界面布局、手机登记信息以及 OBS 和 Twitch 联动信息保存在相应电脑的 Windows 用户账户文件夹中。连接 Twitch 时，Windows 程序直接与 Twitch 通信，相关信息不会发送给运营者。连接 CHZZK 时，直播设置和聊天请求由 Windows 程序直接与 CHZZK 通信。但在将登录代码换成令牌、刷新或撤销令牌以及查找分类时，为保护 CHZZK 要求的应用密钥，会经过运营者的中转服务器（Cloudflare Workers）。中转服务器仅将请求转发给 CHZZK，不会保存或记录令牌及请求内容。
 
 ## 7. 检查更新
 

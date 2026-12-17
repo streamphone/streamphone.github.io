@@ -55,7 +55,7 @@ The phone communicates with the registered PC on the same local network using TL
 
 ## 6. Windows Program
 
-The Windows program stores the control screen layout, phone registration information, and OBS and Twitch integration information in the Windows user account folder on the relevant PC. When Twitch is connected, the Windows program communicates directly with Twitch, and such information is not transmitted to the Operator.
+The Windows program stores the control screen layout, phone registration information, and OBS and Twitch integration information in the Windows user account folder on the relevant PC. When Twitch is connected, the Windows program communicates directly with Twitch, and such information is not transmitted to the Operator. When CHZZK is connected, the Windows program communicates directly with CHZZK for stream settings and chat requests. However, exchanging the login code for tokens, refreshing or revoking tokens, and searching categories go through the Operator's relay server (Cloudflare Workers) to protect the app secret that CHZZK requires. The relay server only forwards the requests to CHZZK and does not store or log tokens or request contents.
 
 ## 7. Update Checks
 

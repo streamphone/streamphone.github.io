@@ -55,7 +55,7 @@ StreamPhone 的營運者（以下稱「營運者」）依照本隱私權政策�
 
 ## 6. Windows 程式
 
-Windows 程式會將操作畫面配置、手機登錄資訊以及 OBS 與 Twitch 連動資訊儲存在該電腦的 Windows 使用者帳戶資料夾中。連接 Twitch 時，Windows 程式直接與 Twitch 通訊，相關資訊不會傳送給營運者。
+Windows 程式會將操作畫面配置、手機登錄資訊以及 OBS 與 Twitch 連動資訊儲存在該電腦的 Windows 使用者帳戶資料夾中。連接 Twitch 時，Windows 程式直接與 Twitch 通訊，相關資訊不會傳送給營運者。連接 CHZZK 時，直播設定與聊天要求由 Windows 程式直接與 CHZZK 通訊。但在將登入代碼換成權杖、更新或撤銷權杖以及搜尋分類時，為保護 CHZZK 要求的應用程式密鑰，會經過營運者的中繼伺服器（Cloudflare Workers）。中繼伺服器僅將要求轉送給 CHZZK，不會儲存或記錄權杖及要求內容。
 
 ## 7. 檢查更新
 
